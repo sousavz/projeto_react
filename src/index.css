@@ -1,0 +1,28 @@
+/* index.css */
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  width: 100%;;
+  font-family: open-sans, sans-serif;
+  
+  
+  /* COR PADRÃO  (o fundo da seção principal) */
+  background-color: #ECEFF2; 
+  
+}
+
+#root {
+  display: flex; 
+  flex-direction: column;
+  overflow: hidden;
+  
+}
+
+.main-content{
+  flex-grow: 1;
+  overflow-y: auto;
+  margin-bottom: 0;
+
+}
+
